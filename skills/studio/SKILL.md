@@ -1,0 +1,89 @@
+---
+name: studio
+description: Entry point for Creative Studio. Use when a design, frontend, animation, motion graphics, image or video request could match several bundled skills, spans more than one of them, or the user asks for "studio" or what is available.
+---
+
+# Creative Studio
+
+Route the request to the smallest set of skills below. Load each with the Skill tool (or read `${CLAUDE_PLUGIN_ROOT}/skills/<folder>/SKILL.md`) before doing the work.
+
+## Rules
+
+- Pick one lead skill. Add others only for a distinct stage: direction, then build, then motion, then review.
+- Several skills hold strong, conflicting taste rules. The user's brief wins, then the lead skill. Do not blend the rule sets of `design-taste-frontend`, `impeccable` and `web-design-engineer` in one build.
+- Ask before any paid API call or any download or run of a binary.
+
+## Pick a visual direction, palette, fonts, UX rules
+
+- `ui-ux-pro-max`: UI/UX design intelligence for web, mobile, and desktop.
+- `design-system`: Token architecture, component specifications, and slide generation.
+- `brand`: Brand voice, visual identity, messaging frameworks, asset management, brand consistency.
+- `ui-styling`: Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs
+
+## Build or redesign a marketing/company website
+
+- `design-taste-frontend`: tasteskill 2.5.1, the anti-slop frontend skill.
+- `web-design-engineer`: Build or redesign polished browser-rendered visual artifacts with HTML/CSS/JavaScript/React: pages, dashboards, prototypes, slide decks, animations, UI mockups, and data 
+
+## Design, critique, audit or polish any frontend
+
+- `impeccable`: Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android screens, or a design s
+- `emil-design-eng`: Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great.
+- `apple-design`: Apple's approach to interface design and fluid, physical motion, translated for the web.
+- `break-ui`: Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fields, huge counts, zero items, long labels, non-Lat
+- `fix-layout-shift`: Find and fix every layout shift in an app — content that jumps when fonts, images, or data arrive, buttons that move right before you click them, text that changes width 
+- `mobile-native`: Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate "a website in a browser" from something that feels installed.
+- `pick-ui-library`: Pick the library for a frontend task from a curated list — primitives, toasts, drawers, command menus, OTP, numbers, charts, virtualization, drag and drop, state, styling
+- `prototype`: Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip through them live and promote the one that feels r
+- `learn-taste`: Turn a session's design corrections into rules, with their why, in DESIGN.md, a project skill, or a lint check.
+- `ask-emil`: Ask which skill or flow fits your situation.
+- `ask-sonner`: Guide to Sonner, the React toast library — install and wire up the Toaster, pick the right toast() call, promise and loading toasts, updating, dismissing and persisting t
+- `write-swift`: How to write modern Swift well — modeling with value types, Swift 6 data-race safety and approachable concurrency (@concurrent, main-actor-by-default, actors, task groups
+
+## UI animation and gestures in code
+
+- `animate`: Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which prop
+- `animate-expo`: Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which p
+- `animation-performance`: Keep web animations inside the frame budget — animate composite-only properties, keep motion off the main thread when the page is busy, and find the cause when an animati
+- `animation-vocabulary`: Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term ("the bouncy thing when a popover opens" → Pop in; "the iOS
+- `choreograph`: Coordinate several elements that animate together — decide what moves, in what order, how much they overlap, and what stays still — so a group reads as one intentional mo
+- `gestures`: Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible.
+- `find-animation-opportunities`: Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't.
+- `improve-animations`: Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or ch
+- `review-animations`: Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy.
+- `remove-animations`: Find the animations an interface doesn't need and remove them — motion on keyboard actions, high-frequency surfaces, functional data, and decoration with no purpose — the
+
+## Motion graphics and video
+
+- `motion-brief-writer`: Turns a rough idea for an animated graphic into a precise build brief for Claude Code, in your own brand.
+- `motion-prompt-writer`: Write a complete 8-part Claude Motion prompt (The bar, Format, The one rule, Look, Motion, Never, Before you finish, The scene) for one short looping motion graphic, in y
+- `reference-to-motion`: Turn references you admire into a scene-by-scene Claude Motion prompt for your own topic and brand.
+- `brand-intake`: The setup step every other skill in this pack reads.
+- `motion-effects`: Build any of 16 premium motion effects from scratch in your own brand, as one 8-second looping HTML file with window.seek(seconds) so it exports frame-exact to MP4 or GIF
+- `launch-video`: Make a 30-45 second product launch video in code with Claude Code, the kind SaaS companies post on launch day.
+- `apple-launch-film`: Rebuild an Apple-style Mac launch film entirely in code with Claude Code.
+- `title-sequence-3d`: Make a cinematic 3D title sequence (8-15 seconds) in code with Claude Code and Three.js.
+- `vox-explainer`: Make a short Vox-style documentary explainer (30-60 seconds) entirely in code with Claude Code.
+- `animated-chart`: Make a looping animated chart for LinkedIn or a newsletter in code with Claude Code.
+- `milestone-reveal`: Make a 12-second looping milestone clip in code with Claude Code.
+- `model-showdown`: Give the same motion brief to three AI models, keep each first try, render all three the same way and stack them into one comparison video with model names and logos.
+- `newsletter-promo`: Turn a newsletter edition into a 12-20 second promo clip for LinkedIn, Instagram or X that drives people to read and subscribe.
+- `loop-cover`: Turn a newsletter or blog cover into a seamless looping GIF at 896 x 640, 180 frames at 20fps.
+- `reel-export`: Turn any horizontal or square motion video into a 1080 x 1920 Instagram Reel or TikTok that uploads cleanly.
+- `motion-showreel`: 用代码制作图形、文字或界面动画视频，输出 MP4 和可编辑源码，最长 20 分钟。适用于动效作品集、产品片、UI 动效、动态排版、Logo 片头、生成艺术与讲解视频；支持独立选择 BGM/音效来源、用户口播，以及用用户提供的口播稿通过 TTS 合成语音。不用于实拍制作、写实人物生成或一般视频剪辑。
+- `web-video-presentation`: 把一篇文章或口播稿，做成"看起来像视频"的点击驱动 16:9 网页演示，可选合成口播音频。流程：原始文章 → **一次产出**口播稿 + outline 开发计划 → 用户**一次对齐** 5 件事（稿子 / outline / 主题 / 素材 / 开发模式）→ 网页开发（逐章 / 顺序 / 并行）→ 可选音频合成（provider-ag
+
+## AI image generation
+
+- `gpt-image-2`: 面向 GPT Image 2 的图像生成 / 编辑技能。可在 3 种环境下使用：(A) Garden 本地模式，通过 OpenAI 兼容接口直接出图并落盘；(B) Host-Native 模式，把本 Skill 当作提示词工程指引，把渲染好的 prompt 交给宿主 Agent 自带的图像工具出图；(C) Advisor 模式，宿主无任何
+
+## Logos, banners, slides, articles
+
+- `design`: Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or UberLLM AI), corporate identity program 
+- `banner-design`: Design banners for social media, ads, website heroes, creative assets, and print.
+- `slides`: Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies.
+- `beautiful-article`: 把用户提供的素材（网页 URL / PDF / DOCX / Markdown / 纯文本 / 截图 / 粘贴材料）编辑、设计成一篇美丽的、可离线打开和分享的**单文件 HTML 网页文章**。基于 reacticle 组件协议：不手写裸 HTML/CSS，而用语义组件 + 受主题约束的 Raw 自由层；按 source→规划→双确认→生
+
+## Answering from a local knowledge base
+
+- `kb-retriever`: 面向本地知识库目录的检索和问答助手。核心流程：(1)分层索引导航 (2)遇到PDF/Excel时必须先读取references学习处理方法 (3)处理文件后再检索。按文件类型组合使用 grep、Read、pdfplumber、pandas 进行渐进式检索，避免整文件加载。用户问题涉及"从知识库目录回答问题/检索信息/查资料"时使用。
