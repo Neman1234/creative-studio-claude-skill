@@ -1,4 +1,6 @@
-# Creative Studio
+# creative-Claude-code-skill-v2
+
+Creative Studio plus the `website-builder-setup` skill, in one package.
 
 Start with the `studio` skill, or just describe the task.
 
@@ -27,3 +29,13 @@ License texts are in `licenses/`; some skills carry further font or asset licens
 - Node 22+ and Chrome/Chromium for the taste skill checkers; Python 3 for ui-ux-pro-max; ffmpeg for video export.
 - impeccable downloads a checksum-verified binary from its GitHub releases on first use.
 - Paid or optional keys: OPENAI_API_KEY, GEMINI_API_KEY and others, depending on the skill.
+
+## v2 additions
+
+- `website-builder-setup` (from https://github.com/tenfoldmarc/website-builder-setup, by @tenfoldmarc): guided install of UI/UX Pro Max, Framer Motion and 21st.dev Magic. Included unmodified under `skills/website-builder-setup/`. It runs `npm install -g`, edits `~/.claude.json` to add an MCP server and needs a 21st.dev API key. Read it before running.
+- The `studio` router lists it under the website section.
+- The upstream repo shipped no license file, so none is bundled; check the source before redistributing.
+
+## Install
+
+Copy this folder to `~/.claude/plugins/creative-Claude-code-skill-v2` or add it as a local plugin, then ask for `studio`.
