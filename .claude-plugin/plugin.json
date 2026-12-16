@@ -1,8 +1,8 @@
 {
-  "name": "creative-studio",
-  "version": "1.0.0",
-  "description": "Design, frontend, animation, motion graphics and AI media skills from six open-source collections, with one entry point.",
+  "name": "creative-Claude-code-skill-v2",
+  "version": "2.0.0",
+  "description": "Creative Studio (design, frontend, animation, motion graphics, AI media skills) plus the tenfoldmarc website-builder-setup skill (UI/UX Pro Max + Framer Motion + 21st.dev), with one entry point.",
   "author": {
-    "name": "Packaged from six open-source projects"
+    "name": "Packaged from Neman1234/creative-studio-claude-skill and tenfoldmarc/website-builder-setup"
   }
 }
