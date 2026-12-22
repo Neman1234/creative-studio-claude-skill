@@ -241,3 +241,15 @@ Route the request to the smallest set of skills below. Load each with the Skill 
 - `pdf`: Create and manipulate PDFs.
 - `pptx`: Create PowerPoint presentations.
 - `xlsx`: Create and edit Excel spreadsheets.
+
+## Lazy senior dev mode, code review, and repo audits (not design-related)
+
+These are a different domain from the rest of this plugin — general coding discipline rather than design/frontend/content — but are bundled here since they arrived with the collection.
+
+- `ponytail`: Lazy senior dev mode for any coding task — the smallest change that fully solves it. Session-sticky until the user says "stop ponytail"; levels `lite`, `full` (default), `ultra`.
+- `ponytail-review`: Quality review of a change — correctness, safety, load, test coverage, and whether every line is needed. Reads connected code, not just the diff.
+- `ponytail-audit`: One-shot quality audit of a whole repo — bugs, security holes, untested risky code, slow paths, what to delete/merge/split. Changes nothing.
+- `ponytail-debt`: Lists every `shortcut:`/`ponytail:` comment in the codebase as a debt ledger. Changes nothing.
+- `ponytail-gain`: Displays ponytail's measured benchmark savings (code, cost, speed).
+- `ponytail-help`: Quick reference card for ponytail levels, skills, and commands.
+- `ponytail-task-to-pr`: Turns a task into a GitHub PR — worktree, branch, code, tests, PR, then up to 10 review rounds with inline-comment fixes. Pushes and posts to GitHub, so only run it when the user explicitly calls `/ponytail-task-to-pr`, never on your own.

@@ -1,6 +1,6 @@
 # Creative Studio
 
-Design, frontend, animation, motion graphics, AI media, SEO, Google Workspace, outreach, and developer skills from twelve open-source collections, in one package — 181 skills behind a single `studio` entry point.
+Design, frontend, animation, motion graphics, AI media, SEO, Google Workspace, outreach, lazy-dev/code-review, and developer skills from thirteen open-source collections, in one package — 188 skills behind a single `studio` entry point.
 
 Start with the `studio` skill, or just describe the task; `studio` routes you to the right skill(s).
 
@@ -20,8 +20,9 @@ Start with the `studio` skill, or just describe the task; `studio` routes you to
 | Agent-Reach | https://github.com/Panniantong/Agent-Reach | aa2aaa6 | MIT | 1 |
 | anthropics/skills | https://github.com/anthropics/skills | c82f95b | — | 19 |
 | website-builder-setup | https://github.com/tenfoldmarc/website-builder-setup | — | none upstream | 1 |
+| ponytail | https://github.com/dietrichgebert/ponytail | c018488 | MIT | 7 |
 
-Plus the bundled `studio` router skill (not from any upstream repo) — 181 skills total.
+Plus the bundled `studio` router skill (not from any upstream repo) — 188 skills total.
 
 License texts are in `licenses/`, one subfolder or file per collection; some individual skills carry further font or asset licenses in their own folders.
 
@@ -34,6 +35,7 @@ License texts are in `licenses/`, one subfolder or file per collection; some ind
 - **Agent-Reach** — multi-channel outreach automation: lead discovery, personalized messaging, campaign management.
 - **anthropics/skills** — developer and authoring tools: skill-creator, mcp-builder, web-artifacts-builder, webapp-testing, canvas-design, algorithmic-art, frontend-design, brand-guidelines, theme-factory, docx/pdf/pptx/xlsx, and more.
 - **website-builder-setup** — one-time guided install of UI/UX Pro Max, Framer Motion and the 21st.dev Magic MCP server.
+- **ponytail** — lazy senior dev mode for coding tasks (smallest-diff discipline), plus one-shot code review, repo audit, tech-debt ledger, benchmark display, a help card, and a task-to-PR flow. Not design-related; bundled here because it arrived with this collection. Only the 7 `skills/*/SKILL.md` instruction skills are included — upstream's cross-editor hook/statusline/webhook "task board" system (which can optionally POST task data to an external URL) was left out as out of scope for a skills bundle.
 
 ## Changes from upstream
 
@@ -42,6 +44,7 @@ License texts are in `licenses/`, one subfolder or file per collection; some ind
 - Test folders and caches left out.
 - Added the `studio` router skill, which now also covers SEO, Google Workspace, outreach, and the Anthropic developer-tool skills.
 - `website-builder-setup` included unmodified from upstream.
+- From ponytail: only the `skills/` folder's 7 SKILL.md skills included. Left out: the multi-editor hook/statusline/band tracking system (JS hooks, `.claude.json`/settings wiring, local CSV task ledger, optional webhook POST of task data) and the non-Claude plugin manifests (.codex-plugin, .devin-plugin, .grok-plugin, .kimi-plugin, .qoder-plugin, etc.).
 
 ## Needs
 

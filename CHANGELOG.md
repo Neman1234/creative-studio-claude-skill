@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.2.0
+
+### Added
+- 7 skills from https://github.com/dietrichgebert/ponytail (by @DietrichGebert): `ponytail` (lazy senior dev mode), `ponytail-review`, `ponytail-audit`, `ponytail-debt`, `ponytail-gain`, `ponytail-help`, `ponytail-task-to-pr`. MIT licensed; license text added under `licenses/`.
+- New "Lazy senior dev mode, code review, and repo audits" section in the `studio` router, flagged as a different domain from the rest of the plugin.
+
+### Left out (scope decision)
+- Ponytail's cross-editor hook/statusline/band tracking system: JS hooks for Claude Code, Cursor, Codex, Copilot, Qoder, Kimi, Grok and others; a local task-board CSV ledger; and an optional webhook that can POST each turn's task data (tokens, cost, optionally task names) to an external URL. This is an automation/telemetry layer that needs its own install and configuration, not something to fold silently into a skills bundle.
+- Non-Claude plugin manifests (`.codex-plugin`, `.devin-plugin`, `.grok-plugin`, `.kimi-plugin`, `.qoder-plugin`, etc.), benchmarks, tests, and examples.
+
+### Changed
+- Description and author fields updated to reflect thirteen source collections.
+
 ## 2.1.0
 
 ### Added
