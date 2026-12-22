@@ -1,8 +1,8 @@
-# creative-Claude-code-skill-v2
+# Creative Studio
 
-Creative Studio plus the `website-builder-setup` skill, in one package.
+Design, frontend, animation, motion graphics, AI media, SEO, Google Workspace, outreach, and developer skills from twelve open-source collections, in one package — 181 skills behind a single `studio` entry point.
 
-Start with the `studio` skill, or just describe the task.
+Start with the `studio` skill, or just describe the task; `studio` routes you to the right skill(s).
 
 ## Sources
 
@@ -14,28 +14,44 @@ Start with the `studio` skill, or just describe the task.
 | garden | https://github.com/ConardLi/garden-skills | f2d7ade | MIT | 6 |
 | motion | https://github.com/charlie947/motion-graphics-skills | 229022e | MIT | 15 |
 | impeccable | https://github.com/pbakaus/impeccable | fd00b34 | Apache-2.0 | 1 |
+| scroll-craft | https://github.com/nateherkai/scroll-craft | 75d81f7 | MIT | 1 |
+| open-seo | https://github.com/every-app/open-seo | 0c8af8d | MIT | 12 |
+| googleworkspace/cli | https://github.com/googleworkspace/cli | a03c82b | Apache-2.0 | 95 |
+| Agent-Reach | https://github.com/Panniantong/Agent-Reach | aa2aaa6 | MIT | 1 |
+| anthropics/skills | https://github.com/anthropics/skills | c82f95b | — | 19 |
+| website-builder-setup | https://github.com/tenfoldmarc/website-builder-setup | — | none upstream | 1 |
 
-License texts are in `licenses/`; some skills carry further font or asset licenses in their own folders.
+Plus the bundled `studio` router skill (not from any upstream repo) — 181 skills total.
+
+License texts are in `licenses/`, one subfolder or file per collection; some individual skills carry further font or asset licenses in their own folders.
+
+## What each collection covers
+
+- **ui-ux-pro-max, emil, taste, garden, motion, impeccable** — design direction, frontend builds, UI animation/gestures, motion graphics and video, AI image generation, logos/banners/slides, and a local-knowledge-base retriever.
+- **scroll-craft** — scroll-driven animation and parallax effects.
+- **open-seo** — SEO audits, keyword research/clustering, competitor and competitive-landscape analysis, link prospecting, local SEO, and AI-visibility auditing. Ships an MCP server (`.mcp.json` → `https://app.openseo.so/mcp`).
+- **googleworkspace/cli** — Gmail, Calendar, Drive, Docs, Sheets, Slides, Forms, Chat, Meet, Keep, Tasks, People, Classroom, Apps Script and ModelArmor skills, plus multi-step workflows, single-purpose recipes, and role-based persona skills.
+- **Agent-Reach** — multi-channel outreach automation: lead discovery, personalized messaging, campaign management.
+- **anthropics/skills** — developer and authoring tools: skill-creator, mcp-builder, web-artifacts-builder, webapp-testing, canvas-design, algorithmic-art, frontend-design, brand-guidelines, theme-factory, docx/pdf/pptx/xlsx, and more.
+- **website-builder-setup** — one-time guided install of UI/UX Pro Max, Framer Motion and the 21st.dev Magic MCP server.
 
 ## Changes from upstream
 
 - Automatic hooks removed: impeccable's session/edit/stop hooks and the taste skill's stop hook.
 - gpt-image-2: script paths in SKILL.md updated.
 - Test folders and caches left out.
-- Added the `studio` router skill.
+- Added the `studio` router skill, which now also covers SEO, Google Workspace, outreach, and the Anthropic developer-tool skills.
+- `website-builder-setup` included unmodified from upstream.
 
 ## Needs
 
 - Node 22+ and Chrome/Chromium for the taste skill checkers; Python 3 for ui-ux-pro-max; ffmpeg for video export.
 - impeccable downloads a checksum-verified binary from its GitHub releases on first use.
+- open-seo's skills call its hosted MCP server at `app.openseo.so`.
+- googleworkspace/cli skills need Google Workspace OAuth credentials configured for the relevant APIs (Gmail, Calendar, Drive, etc.).
+- website-builder-setup runs `npm install -g`, edits `~/.claude.json` to add an MCP server, and needs a 21st.dev API key — read it before running.
 - Paid or optional keys: OPENAI_API_KEY, GEMINI_API_KEY and others, depending on the skill.
-
-## v2 additions
-
-- `website-builder-setup` (from https://github.com/tenfoldmarc/website-builder-setup, by @tenfoldmarc): guided install of UI/UX Pro Max, Framer Motion and 21st.dev Magic. Included unmodified under `skills/website-builder-setup/`. It runs `npm install -g`, edits `~/.claude.json` to add an MCP server and needs a 21st.dev API key. Read it before running.
-- The `studio` router lists it under the website section.
-- The upstream repo shipped no license file, so none is bundled; check the source before redistributing.
 
 ## Install
 
-Copy this folder to `~/.claude/plugins/creative-Claude-code-skill-v2` or add it as a local plugin, then ask for `studio`.
+Copy this folder to `~/.claude/plugins/creative-studio` or add it as a local plugin, then ask for `studio`.
