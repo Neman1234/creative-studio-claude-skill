@@ -1,6 +1,6 @@
 ---
 name: studio
-description: Entry point for Creative Studio. Use when a design, frontend, animation, motion graphics, image or video request could match several bundled skills, spans more than one of them, or the user asks for "studio" or what is available.
+description: Entry point for Creative Studio. Use when a design, frontend, animation, motion graphics, SEO, Google Workspace, outreach, developer tooling, image or video request could match several bundled skills, spans more than one of them, or the user asks for "studio" or what is available.
 ---
 
 # Creative Studio
@@ -87,3 +87,155 @@ Route the request to the smallest set of skills below. Load each with the Skill 
 ## Answering from a local knowledge base
 
 - `kb-retriever`: 面向本地知识库目录的检索和问答助手。核心流程：(1)分层索引导航 (2)遇到PDF/Excel时必须先读取references学习处理方法 (3)处理文件后再检索。按文件类型组合使用 grep、Read、pdfplumber、pandas 进行渐进式检索，避免整文件加载。用户问题涉及"从知识库目录回答问题/检索信息/查资料"时使用。
+
+## Scroll and parallax effects
+
+- `scroll-craft`: Build scroll-driven animations and parallax effects for the web.
+
+## SEO, keyword research, and AI visibility
+
+- `seo-audit`: Full technical and on-page SEO audit.
+- `seo-report`: Generate SEO performance reports.
+- `seo-coach`: Interactive SEO guidance and best practices.
+- `seo-project-setup`: Set up an SEO project with tracking and structure.
+- `keyword-research`: Discover and analyze target keywords.
+- `keyword-clustering`: Group keywords by topic and intent.
+- `competitor-analysis`: Analyze competitor SEO strategies.
+- `competitive-landscape`: Map the competitive landscape for a niche.
+- `link-prospecting`: Find link-building opportunities.
+- `local-seo`: Optimize for local search visibility.
+- `ai-visibility-audit`: Audit how visible a site is to AI assistants.
+- `ai-prompt-research`: Research how AI models answer prompts in a niche.
+
+## Google Workspace automation
+
+### Core services
+- `gws-gmail`: Gmail operations — read, search, label, archive.
+- `gws-gmail-send`: Compose and send email.
+- `gws-gmail-reply`: Reply to an email thread.
+- `gws-gmail-reply-all`: Reply-all to an email thread.
+- `gws-gmail-forward`: Forward an email.
+- `gws-gmail-read`: Read email content.
+- `gws-gmail-triage`: Triage and prioritize inbox.
+- `gws-gmail-watch`: Watch for new emails matching criteria.
+- `gws-calendar`: Google Calendar operations.
+- `gws-calendar-agenda`: View calendar agenda.
+- `gws-calendar-insert`: Create calendar events.
+- `gws-drive`: Google Drive file operations.
+- `gws-drive-upload`: Upload files to Drive.
+- `gws-docs`: Google Docs operations.
+- `gws-docs-write`: Write to Google Docs.
+- `gws-sheets`: Google Sheets operations.
+- `gws-sheets-read`: Read from Sheets.
+- `gws-sheets-append`: Append data to Sheets.
+- `gws-slides`: Google Slides operations.
+- `gws-forms`: Google Forms operations.
+- `gws-chat`: Google Chat operations.
+- `gws-chat-send`: Send Google Chat messages.
+- `gws-meet`: Google Meet operations.
+- `gws-keep`: Google Keep notes.
+- `gws-tasks`: Google Tasks.
+- `gws-people`: Google People/Contacts.
+- `gws-classroom`: Google Classroom operations.
+- `gws-script`: Google Apps Script.
+- `gws-script-push`: Push Apps Script code.
+- `gws-admin-reports`: Google Workspace admin reports.
+- `gws-shared`: Shared utilities for GWS skills.
+- `gws-events`: Google Workspace Events API.
+- `gws-events-subscribe`: Subscribe to workspace events.
+- `gws-events-renew`: Renew event subscriptions.
+
+### ModelArmor
+- `gws-modelarmor`: Google ModelArmor content safety.
+- `gws-modelarmor-create-template`: Create ModelArmor templates.
+- `gws-modelarmor-sanitize-prompt`: Sanitize prompts with ModelArmor.
+- `gws-modelarmor-sanitize-response`: Sanitize responses with ModelArmor.
+
+### Workflows (multi-step automations)
+- `gws-workflow`: General workflow runner.
+- `gws-workflow-email-to-task`: Convert emails to tasks.
+- `gws-workflow-file-announce`: Announce new files.
+- `gws-workflow-meeting-prep`: Prepare for meetings.
+- `gws-workflow-standup-report`: Generate standup reports.
+- `gws-workflow-weekly-digest`: Create weekly digests.
+
+### Recipes (single-purpose automations)
+- `recipe-create-events-from-sheet`: Create calendar events from spreadsheet data.
+- `recipe-send-team-announcement`: Send team announcements.
+- `recipe-review-meet-participants`: Review meeting participants.
+- `recipe-share-event-materials`: Share event materials.
+- `recipe-backup-sheet-as-csv`: Backup a sheet as CSV.
+- `recipe-batch-invite-to-event`: Batch invite to events.
+- `recipe-block-focus-time`: Block focus time on calendar.
+- `recipe-bulk-download-folder`: Bulk download Drive folder.
+- `recipe-collect-form-responses`: Collect form responses.
+- `recipe-compare-sheet-tabs`: Compare sheet tabs.
+- `recipe-copy-sheet-for-new-month`: Copy sheet for new month.
+- `recipe-create-classroom-course`: Create a Classroom course.
+- `recipe-create-doc-from-template`: Create doc from template.
+- `recipe-create-expense-tracker`: Create expense tracker.
+- `recipe-create-feedback-form`: Create feedback form.
+- `recipe-create-gmail-filter`: Create Gmail filter.
+- `recipe-create-meet-space`: Create Meet space.
+- `recipe-create-presentation`: Create presentation.
+- `recipe-create-shared-drive`: Create shared drive.
+- `recipe-create-task-list`: Create task list.
+- `recipe-create-vacation-responder`: Set vacation responder.
+- `recipe-draft-email-from-doc`: Draft email from doc.
+- `recipe-email-drive-link`: Email a Drive link.
+- `recipe-find-free-time`: Find free time slots.
+- `recipe-find-large-files`: Find large files in Drive.
+- `recipe-forward-labeled-emails`: Forward labeled emails.
+- `recipe-generate-report-from-sheet`: Generate report from sheet.
+- `recipe-label-and-archive-emails`: Label and archive emails.
+- `recipe-log-deal-update`: Log deal updates.
+- `recipe-organize-drive-folder`: Organize Drive folder.
+- `recipe-plan-weekly-schedule`: Plan weekly schedule.
+- `recipe-post-mortem-setup`: Set up post-mortem.
+- `recipe-reschedule-meeting`: Reschedule a meeting.
+- `recipe-review-overdue-tasks`: Review overdue tasks.
+- `recipe-save-email-attachments`: Save email attachments.
+- `recipe-save-email-to-doc`: Save email to doc.
+- `recipe-schedule-recurring-event`: Schedule recurring event.
+- `recipe-share-doc-and-notify`: Share doc and notify.
+- `recipe-share-folder-with-team`: Share folder with team.
+- `recipe-sync-contacts-to-sheet`: Sync contacts to sheet.
+- `recipe-watch-drive-changes`: Watch Drive for changes.
+
+### Persona skills (role-based workflows)
+- `persona-content-creator`: Content creator workflows.
+- `persona-customer-support`: Customer support workflows.
+- `persona-event-coordinator`: Event coordinator workflows.
+- `persona-exec-assistant`: Executive assistant workflows.
+- `persona-hr-coordinator`: HR coordinator workflows.
+- `persona-it-admin`: IT admin workflows.
+- `persona-project-manager`: Project manager workflows.
+- `persona-researcher`: Researcher workflows.
+- `persona-sales-ops`: Sales operations workflows.
+- `persona-team-lead`: Team lead workflows.
+
+## Outreach and lead generation
+
+- `agent-reach`: Multi-channel outreach automation — find leads, write personalized messages, and manage campaigns.
+
+## Developer and authoring tools (from Anthropic)
+
+- `skill-creator`: Create, edit, and optimize skills with eval benchmarking.
+- `mcp-builder`: Build MCP servers.
+- `web-artifacts-builder`: Build web artifacts.
+- `webapp-testing`: Test web applications.
+- `canvas-design`: Canvas-based design.
+- `algorithmic-art`: Generate algorithmic art.
+- `frontend-design`: Frontend design guidance.
+- `brand-guidelines`: Brand guidelines management.
+- `theme-factory`: Create UI themes.
+- `slack-gif-creator`: Create GIFs for Slack.
+- `academy-guide`: Learning guide for Claude capabilities.
+- `discernment-nudge`: Discernment and reasoning nudges.
+- `doc-coauthoring`: Co-author documents.
+- `internal-comms`: Internal communications.
+- `claude-api`: Claude API usage guidance.
+- `docx`: Create and edit Word documents.
+- `pdf`: Create and manipulate PDFs.
+- `pptx`: Create PowerPoint presentations.
+- `xlsx`: Create and edit Excel spreadsheets.
