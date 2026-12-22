@@ -1,8 +1,8 @@
 {
   "name": "creative-studio",
-  "version": "2.0.0",
-  "description": "Design, frontend, animation, motion graphics, AI media, SEO, Google Workspace, outreach, and developer skills from eleven open-source collections, with one entry point.",
+  "version": "2.1.0",
+  "description": "Design, frontend, animation, motion graphics, AI media, SEO, Google Workspace, outreach, and developer skills from twelve open-source collections, with one entry point.",
   "author": {
-    "name": "Packaged from eleven open-source projects"
+    "name": "Packaged from twelve open-source projects, including tenfoldmarc/website-builder-setup"
   }
 }

@@ -22,6 +22,8 @@ Route the request to the smallest set of skills below. Load each with the Skill 
 
 ## Build or redesign a marketing/company website
 
+- `website-builder-setup`: One-time guided install of UI/UX Pro Max, Framer Motion and the 21st.dev Magic MCP. Run it first if those tools are not set up yet; it installs software and asks for a 21st.dev API key, so confirm before running.
+
 - `design-taste-frontend`: tasteskill 2.5.1, the anti-slop frontend skill.
 - `web-design-engineer`: Build or redesign polished browser-rendered visual artifacts with HTML/CSS/JavaScript/React: pages, dashboards, prototypes, slide decks, animations, UI mockups, and data 
 
