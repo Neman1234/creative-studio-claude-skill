@@ -59,18 +59,30 @@ License texts are in `licenses/`, one subfolder or file per collection; some ind
 
 ### Claude Code
 
-In a Claude Code terminal session, install straight from this repository (requires Claude Code v2.1.337 or later):
+This repo is both a plugin (`.claude-plugin/plugin.json`) and its own marketplace (`.claude-plugin/marketplace.json`), so there are two ways to install it. Since either installs without a review step, you may want to skim the skills under `skills/` first — see [Plugin security and trust](https://code.claude.com/docs/en/plugins/security.md).
+
+**Option 1 — direct install (requires Claude Code v2.1.337+):**
 
 ```text
 /plugin install Neman1234/creative-studio-claude-skill
 ```
 
-This repo holds a single plugin, so Claude Code installs it at user scope with no confirmation step and runs `/reload-plugins` for you. Since it installs without a review step, you may want to skim the skills under `skills/` first — see [Plugin security and trust](https://code.claude.com/docs/en/plugins/security.md).
+This repo holds a single plugin, so Claude Code installs it at user scope with no confirmation step and runs `/reload-plugins` for you.
 
-**If that prints `Marketplace "Neman1234/creative-studio-claude-skill" not found`:** your Claude Code is older than v2.1.337, which is required for this direct git-address form. Either update Claude Code, or use this form instead (works on v2.1.275+):
+**Option 2 — add the marketplace, then install (works on older versions too):**
 
 ```text
-/plugin install creative-studio --marketplace Neman1234/creative-studio-claude-skill
+/plugin marketplace add Neman1234/creative-studio-claude-skill
+/plugin install creative-studio@creative-studio-claude-skill
+```
+
+Or as one line: `/plugin install creative-studio --marketplace Neman1234/creative-studio-claude-skill`
+
+From a shell, without starting a session:
+
+```bash
+claude plugin marketplace add Neman1234/creative-studio-claude-skill
+claude plugin install creative-studio@creative-studio-claude-skill
 ```
 
 Once installed, confirm it worked: type `/` in a session and look for skills under `/creative-studio:<skill>`, or run `claude plugin list` in your shell.
