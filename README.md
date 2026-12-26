@@ -57,4 +57,18 @@ License texts are in `licenses/`, one subfolder or file per collection; some ind
 
 ## Install
 
+### Claude Code
+
+In a Claude Code terminal session, install straight from this repository (requires Claude Code v2.1.337 or later):
+
+```text
+/plugin install Neman1234/creative-studio-claude-skill
+```
+
+This repo holds a single plugin, so Claude Code installs it at user scope with no confirmation step and runs `/reload-plugins` for you. Since it installs without a review step, you may want to skim the skills under `skills/` first — see [Plugin security and trust](https://code.claude.com/docs/en/plugins/security.md).
+
+Once installed, confirm it worked: type `/` in a session and look for skills under `/creative-studio:<skill>`, or run `claude plugin list` in your shell.
+
+### Manual / other hosts
+
 Copy this folder to `~/.claude/plugins/creative-studio` or add it as a local plugin, then ask for `studio`.
