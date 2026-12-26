@@ -67,6 +67,12 @@ In a Claude Code terminal session, install straight from this repository (requir
 
 This repo holds a single plugin, so Claude Code installs it at user scope with no confirmation step and runs `/reload-plugins` for you. Since it installs without a review step, you may want to skim the skills under `skills/` first — see [Plugin security and trust](https://code.claude.com/docs/en/plugins/security.md).
 
+**If that prints `Marketplace "Neman1234/creative-studio-claude-skill" not found`:** your Claude Code is older than v2.1.337, which is required for this direct git-address form. Either update Claude Code, or use this form instead (works on v2.1.275+):
+
+```text
+/plugin install creative-studio --marketplace Neman1234/creative-studio-claude-skill
+```
+
 Once installed, confirm it worked: type `/` in a session and look for skills under `/creative-studio:<skill>`, or run `claude plugin list` in your shell.
 
 ### Manual / other hosts
