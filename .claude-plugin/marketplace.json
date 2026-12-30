@@ -4,12 +4,12 @@
     "name": "Neman1234",
     "url": "https://github.com/Neman1234"
   },
-  "description": "Marketplace for the Creative Studio plugin: design, frontend, animation, motion graphics, AI media, SEO, Google Workspace, outreach, lazy-dev/code-review, and developer skills from thirteen open-source collections.",
+  "description": "Marketplace for the Creative Studio plugin: a single Claude Code skill covering design, frontend, animation, motion graphics, AI media, SEO, Google Workspace, outreach, lazy-dev/code-review, and developer tooling, consolidated from thirteen open-source collections.",
   "plugins": [
     {
       "name": "creative-studio",
       "source": "./",
-      "description": "Design, frontend, animation, motion graphics, AI media, SEO, Google Workspace, outreach, lazy-dev/code-review, and developer skills from thirteen open-source collections, with one entry point."
+      "description": "A single skill (`studio`) covering design, frontend, animation, motion graphics, AI media, SEO, Google Workspace, outreach, lazy-dev/code-review, and developer tooling, consolidated from thirteen open-source collections."
     }
   ]
 }

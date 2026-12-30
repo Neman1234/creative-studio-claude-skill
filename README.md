@@ -1,12 +1,14 @@
 # Creative Studio
 
-Design, frontend, animation, motion graphics, AI media, SEO, Google Workspace, outreach, lazy-dev/code-review, and developer skills from thirteen open-source collections, in one package — 188 skills behind a single `studio` entry point.
+Design, frontend, animation, motion graphics, AI media, SEO, Google Workspace, outreach, lazy-dev/code-review, and developer tooling from thirteen open-source collections, consolidated into **one Claude Code skill**: `studio`.
 
-Start with the `studio` skill, or just describe the task; `studio` routes you to the right skill(s).
+As of v3.0.0 this plugin registers only one skill. The 187 topics that used to be independent skills are now reference material under `skills/studio/references/`, each in its own folder with an `INSTRUCTIONS.md` (plus whatever `scripts/`, `assets/`, or `references/` it originally shipped with, untouched). `studio`'s own SKILL.md is a router: it reads the request, picks the smallest relevant set of those folders, and reads each `INSTRUCTIONS.md` before doing the work. See [Structure](#structure) below for why, and what changed mechanically.
+
+Just describe the task; `studio` is the only trigger, and it routes internally from there.
 
 ## Sources
 
-| Collection | Repository | Commit | License | Skills |
+| Collection | Repository | Commit | License | Reference topics |
 |---|---|---|---|---|
 | ui-ux-pro-max | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | 81926e8 | MIT | 7 |
 | emil | https://github.com/emilkowalski/skills | f2a50de | MIT | 21 |
@@ -22,9 +24,30 @@ Start with the `studio` skill, or just describe the task; `studio` routes you to
 | website-builder-setup | https://github.com/tenfoldmarc/website-builder-setup | — | none upstream | 1 |
 | ponytail | https://github.com/dietrichgebert/ponytail | c018488 | MIT | 7 |
 
-Plus the bundled `studio` router skill (not from any upstream repo) — 188 skills total.
+187 reference topics total, all read internally by the one registered skill, `studio`.
 
-License texts are in `licenses/`, one subfolder or file per collection; some individual skills carry further font or asset licenses in their own folders.
+License texts are in `licenses/`, one subfolder or file per collection; some individual topics carry further font or asset licenses in their own folders.
+
+## Structure
+
+Through v2.2.0, each of the items above was packaged as its own independent Claude Code skill (188 total, including the `studio` router), each separately listed and separately invocable. As of v3.0.0, the plugin registers **one skill only**:
+
+```
+skills/studio/
+  SKILL.md                        the only frontmatter Claude Code discovers
+  references/
+    <original-skill-name>/
+      INSTRUCTIONS.md              the old SKILL.md body, renamed
+      scripts/ assets/ references/ ...   whatever that topic originally shipped with, untouched
+    ... (187 of these)
+```
+
+Why: 188 separately-listed skills was unwieldy to browse and install. Folding the other 187 into reference material that `studio` reads on demand (the same progressive-disclosure pattern recommended for any large skill) keeps every original capability intact — same instructions, same scripts, same assets — while the plugin now looks like what it is: one tool with a lot of knowledge behind it, not 188 tools.
+
+What this changes in practice:
+- `studio` is the only skill name Claude Code will suggest or let you invoke by name. There is no `/creative-studio:gpt-image-2` anymore — ask for the task and `studio` reads the right reference folder itself.
+- Internal `${CLAUDE_PLUGIN_ROOT}` paths that pointed at `skills/<name>/...` were updated to `skills/studio/references/<name>/...` (only `gpt-image-2` used this pattern; checked and fixed).
+- Nothing was deleted. Every topic's full original content is still here, just relocated and with its entry file renamed from `SKILL.md` to `INSTRUCTIONS.md` so it's not mistaken for a registered skill.
 
 ## What each collection covers
 
@@ -39,12 +62,12 @@ License texts are in `licenses/`, one subfolder or file per collection; some ind
 
 ## Changes from upstream
 
-- Automatic hooks removed: impeccable's session/edit/stop hooks and the taste skill's stop hook.
-- gpt-image-2: script paths in SKILL.md updated.
+- Automatic hooks removed: impeccable's session/edit/stop hooks and the taste skill's stop hook (removed before the v3.0.0 restructure, so consolidation didn't newly break them).
+- gpt-image-2: script paths updated, twice — once for its own SKILL.md, again for the v3.0.0 move into `references/gpt-image-2/`.
 - Test folders and caches left out.
-- Added the `studio` router skill, which now also covers SEO, Google Workspace, outreach, and the Anthropic developer-tool skills.
 - `website-builder-setup` included unmodified from upstream.
-- From ponytail: only the `skills/` folder's 7 SKILL.md skills included. Left out: the multi-editor hook/statusline/band tracking system (JS hooks, `.claude.json`/settings wiring, local CSV task ledger, optional webhook POST of task data) and the non-Claude plugin manifests (.codex-plugin, .devin-plugin, .grok-plugin, .kimi-plugin, .qoder-plugin, etc.).
+- From ponytail: only the 7 instruction topics included. Left out: the multi-editor hook/statusline/band tracking system (JS hooks, `.claude.json`/settings wiring, local CSV task ledger, optional webhook POST of task data) and the non-Claude plugin manifests (.codex-plugin, .devin-plugin, .grok-plugin, .kimi-plugin, .qoder-plugin, etc.).
+- v3.0.0: all 187 non-`studio` skills folded into `studio`'s own reference material (see [Structure](#structure)). Each one's `SKILL.md` was renamed `INSTRUCTIONS.md` in place; no content removed.
 
 ## Needs
 
@@ -85,7 +108,7 @@ claude plugin marketplace add Neman1234/creative-studio-claude-skill
 claude plugin install creative-studio@creative-studio-claude-skill
 ```
 
-Once installed, confirm it worked: type `/` in a session and look for skills under `/creative-studio:<skill>`, or run `claude plugin list` in your shell.
+Once installed, confirm it worked: type `/` in a session and look for `/creative-studio:studio` (the only skill this plugin registers), or run `claude plugin list` in your shell.
 
 ### Manual / other hosts
 

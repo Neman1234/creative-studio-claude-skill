@@ -1,16 +1,37 @@
 ---
 name: studio
-description: Entry point for Creative Studio. Use when a design, frontend, animation, motion graphics, SEO, Google Workspace, outreach, developer tooling, image or video request could match several bundled skills, spans more than one of them, or the user asks for "studio" or what is available.
+description: >-
+  Creative Studio: a single skill covering UI/UX and frontend design, animation and
+  motion graphics, AI image generation, logos/banners/slides/articles, scroll and
+  parallax effects, SEO and AI-visibility audits, Google Workspace automation (Gmail,
+  Calendar, Drive, Docs, Sheets, Slides, Forms, Chat, Meet, Apps Script), multi-channel
+  outreach and lead generation, developer and authoring tools (skill and MCP-server
+  building, docx/pdf/pptx/xlsx), and lazy-senior-dev-mode coding discipline with code
+  review and repo audits. Use for any request to design, build, redesign, critique,
+  animate, or polish a UI, app, or website; create a logo, banner, slide deck, or
+  image; make a motion graphic or video; audit or improve SEO or AI visibility;
+  automate a Google Workspace task; find leads or write outreach; build a skill, MCP
+  server, or Office file; or write, review, or audit code with a minimal-diff,
+  senior-engineer discipline. Also use when the user asks for "studio" or what is
+  available.
 ---
 
 # Creative Studio
 
-Route the request to the smallest set of skills below. Load each with the Skill tool (or read `${CLAUDE_PLUGIN_ROOT}/skills/<folder>/SKILL.md`) before doing the work.
+This is the plugin's only skill. Everything below is reference material, not separate
+skills — each topic has its own folder under `references/`, with an `INSTRUCTIONS.md`
+(and often its own `scripts/`, `assets/`, or `references/` beside it, carried over
+unchanged from its original skill folder).
+
+Route the request to the smallest set of topics below, then **read**
+`${CLAUDE_PLUGIN_ROOT}/skills/studio/references/<folder>/INSTRUCTIONS.md` for each one
+before doing the work. Do not try to load these by name with the Skill tool — only
+`studio` itself is a registered skill.
 
 ## Rules
 
-- Pick one lead skill. Add others only for a distinct stage: direction, then build, then motion, then review.
-- Several skills hold strong, conflicting taste rules. The user's brief wins, then the lead skill. Do not blend the rule sets of `design-taste-frontend`, `impeccable` and `web-design-engineer` in one build.
+- Pick one lead topic. Add others only for a distinct stage: direction, then build, then motion, then review.
+- Several topics hold strong, conflicting taste rules. The user's brief wins, then the lead topic. Do not blend the rule sets of `design-taste-frontend`, `impeccable` and `web-design-engineer` in one build.
 - Ask before any paid API call or any download or run of a binary.
 
 ## Pick a visual direction, palette, fonts, UX rules

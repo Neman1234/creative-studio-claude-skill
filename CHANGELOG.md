@@ -1,5 +1,18 @@
 # Changelog
 
+## 3.0.0
+
+### Changed (breaking)
+- Consolidated all 188 skills into **one skill**: `studio`. The other 187 are no longer independently registered or invocable by name — they're reference material under `skills/studio/references/<name>/`, each with its original `SKILL.md` renamed to `INSTRUCTIONS.md` and its own `scripts/`/`assets/`/`references/` carried over unchanged.
+- Rewrote `studio`'s frontmatter `description` to be the sole trigger for the entire plugin's functionality (previously it only needed to cover "could this span several skills"; now it has to cover everything, since nothing else is separately discoverable).
+- Rewrote `studio`'s top-of-file routing instructions: the old "load with the Skill tool" guidance is gone (nothing left to load that way); it now says to `Read` each `references/<name>/INSTRUCTIONS.md` directly.
+- Fixed the one internal path that referenced a skill's old location: `gpt-image-2`'s `${CLAUDE_PLUGIN_ROOT}/skills/gpt-image-2/scripts/...` → `.../skills/studio/references/gpt-image-2/scripts/...`.
+- `plugin.json` and `marketplace.json` descriptions updated to describe one skill rather than a bundle of 188.
+- No content removed — this is a reorganization, not a trim. Every topic's full instructions, scripts, and assets are still present and still fully usable; they're just reached by `studio` reading a file instead of by name.
+
+### Why
+188 separately-listed skills was unwieldy to install and browse. This matches the progressive-disclosure pattern used for any large individual skill (lean entry point, detailed content loaded on demand) — just applied across the whole plugin instead of within one skill.
+
 ## 2.2.0
 
 ### Added

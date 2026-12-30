@@ -1,7 +1,7 @@
 {
   "name": "creative-studio",
-  "version": "2.2.0",
-  "description": "Design, frontend, animation, motion graphics, AI media, SEO, Google Workspace, outreach, lazy-dev/code-review, and developer skills from thirteen open-source collections, with one entry point.",
+  "version": "3.0.0",
+  "description": "A single Claude Code skill covering design, frontend, animation, motion graphics, AI media, SEO, Google Workspace, outreach, lazy-dev/code-review, and developer tooling, consolidated from thirteen open-source collections. Previously shipped as 188 separate skills; now one skill (`studio`) with the rest folded in as internal reference material.",
   "author": {
     "name": "Packaged from thirteen open-source projects, including tenfoldmarc/website-builder-setup and DietrichGebert/ponytail"
   }
